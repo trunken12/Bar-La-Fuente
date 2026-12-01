@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabaja con nosotros</title>
+    <link rel="stylesheet" href="/css/estilos.css">
+</head>
+
+<body>
+<header>
+        <a href="index.html"><img src="img/logo.png" alt="Bar La Fuente, inicio" width="240" height="70"></a>
+        <nav aria-label="Principal">
+            <a href="index.html">Inicio</a>
+            <a href="carta.html">Carta</a>
+            <a href="menu-del-dia.html">Menú del día</a>
+            <a href="bebidas.html">Bebidas</a>
+            <a href="alergenos.html">Alérgenos</a>
+            <a href="eventos.html">Eventos</a>
+            <a href="reservas.html">Reservas</a>
+            <a href="trabaja.html" aria-current="page">Trabaja con nosotros</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="faq.html">Preguntas</a>
+            <a href="aviso-legal.html">Aviso legal</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Trabaja con nosotros</h1>
+        <form action="enviar.php" method="post" enctype="multipart/form-data">
+    <fieldset>
+        <legend>Trabaja con nosotros</legend>
+
+        <label for="edad">Edad:</label>
+        <input type="number" id="edad" name="edad" min="16" max="99" autocomplete="off" required>
+
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" name="email" placeholder="tu@correo.com" required>
+
+        <label for="puesto">Puesto deseado:</label>
+        <select id="puesto" name="puesto">
+            <option value="camarero">Camarero/a</option>
+            <option value="cocinero">Cocinero/a</option>
+        </select>
+
+        <p>Disponibilidad:</p>
+        <input type="checkbox" id="manana" name="disponibilidad[]" value="mananas">
+        <label for="manana">Mañanas</label>
+
+        <input type="checkbox" id="tarde" name="disponibilidad[]" value="tardes">
+        <label for="tarde">Tardes</label>
+
+        <label for="cv">Adjuntar CV (PDF o Word):</label>
+        <input type="file" id="cv" name="cv" accept=".pdf,.doc,.docx" required>
+
+        <label for="texto">Sobre ti / Experiencia:</label>
+        <textarea id="texto" name="texto" rows="4" placeholder="Cuéntanos tu experiencia previa..."></textarea>
+    </fieldset>
+
+    <input type="submit" value="Enviar candidatura"> 
+    <input type="reset" value="Borrar">
+</form>
+
+    </main>
+    <br>
+    <hr>
+
+    <footer>
+        <p>Bar La Fuente · Calle del Olivo, 12 · 28901 Getafe</p>
+        <p><a href="aviso-legal.html">Aviso legal y cookies</a></p>
+        <p>(c) 2026 Bar La Fuente</p>
+    </footer>
+</body>
+
+</html>

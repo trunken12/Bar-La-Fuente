@@ -1,0 +1,109 @@
+/* Hoja de estilos del bar */
+/* @import url("viejo.css"); */
+
+body {
+  margin: 0;
+  font-family: Georgia, serif; /* Más elegante para un bar */
+  font-size: 1.2rem;
+  background-color: #FAF6F0;
+  color: #2B2118;
+  text-align: center;
+}
+
+header {
+  background-color: #4A1C1F;
+  color: #FAF6F0; /* Texto claro para que resalte en el header oscuro */
+  padding: 1rem;
+  text-align: center;
+}
+
+main p{
+  text-align: center;
+}
+
+h1, h2 {
+  color: #8C2F39;
+}
+
+h1 { 
+  font-size: 2.25rem; 
+}
+
+h2 { 
+  font-size: 1.7rem; 
+  margin-top: 2rem; 
+}
+
+
+ul, ol {
+  list-style: none;
+  padding: 0;
+  line-height: 1.5;
+}
+
+li {
+  text-align:center
+}
+
+nav {
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: 40px;
+  margin-bottom: 20px;
+}
+
+a {
+  color: #8C2F39; /* Tono vino, a juego con tus títulos */
+  text-decoration: none;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+a:hover {
+  color: #4A1C1F; /* Se oscurece al pasar el ratón */
+  text-decoration: underline;
+}
+
+/* 2. Enlaces solo dentro del header (visibles sobre el fondo oscuro) */
+header a {
+  color: #FAF6F0;
+}
+
+header a:hover {
+  color: #E6C27A; /* Mantiene el efecto dorado en la cabecera */
+  text-decoration: none;
+}
+
+table {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 10px;
+  margin-bottom: 30px;
+  border-collapse: collapse; /* Une los bordes de las celdas en una sola línea */
+}
+
+th, td {
+  border: 1px solid #8a948e; /* Gris con buen contraste para que las líneas se vean nítidas */
+  padding: 0.75rem; /* Espacio interno para que el texto no toque las líneas */
+}
+
+th {
+  background-color: #4A1C1F;
+  color: #FAF6F0; /* Texto crema claro */
+  font-weight: bold;
+}
+
+.red {
+  background-color: red;
+}
+
+.green {
+  background-color: green;
+}
+
+
+form{
+   background-color: #f8f4f8;
+}
+

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservas</title>
+    <link rel="stylesheet" href="/css/estilos.css">
+</head>
+
+<body>
+    <header>
+        <a href="index.html"><img src="img/logo.png" alt="Bar La Fuente, inicio" width="240" height="70"></a>
+        <nav aria-label="Principal">
+            <a href="index.html" aria-current="page">Inicio</a>
+            <a href="carta.html">Carta</a>
+            <a href="menu-del-dia.html">Menú del día</a>
+            <a href="bebidas.html">Bebidas</a>
+            <a href="alergenos.html">Alérgenos</a>
+            <a href="eventos.html">Eventos</a>
+            <a href="reservas.html">Reservas</a>
+            <a href="trabaja.html">Trabaja con nosotros</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="faq.html">Preguntas</a>
+            <a href="aviso-legal.html">Aviso legal</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Reservas</h1>
+        <p>Los campos marcados con asterisco son obligatorios.</p>
+        <form action="mailto:reservas@barlafuente.example" method="post" enctype="text/plain">
+            <fieldset>
+                <legend>Tus datos</legend>
+
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="correo">Correo:</label>
+                <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
+
+                <label for="tel">Teléfono:</label>
+                <input type="tel" id="tel" name="tel" maxlength="9" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Tu reserva</legend>
+
+                <label for="fecha">Fecha:</label>
+                <input type="date" id="fecha" name="fecha" required>
+
+                <label for="hora">Hora:</label>
+                <input type="time" id="hora" name="hora" required>
+
+                <label for="personas">Personas:</label>
+                <input type="number" id="personas" name="personas" min="1" max="20" required>
+
+                <p>Zona:</p>
+                <input type="radio" id="interior" name="zona" value="int" checked>
+                <label for="interior">Interior</label>
+
+                <input type="radio" id="terraza" name="zona" value="ter">
+                <label for="terraza">Terraza</label>
+
+                <label for="turno">Turno:</label>
+                <select id="turno" name="turno">
+                    <option value="comida">Comida</option>
+                    <option value="cena">Cena</option>
+                </select>
+
+                <label for="alergias">Alergias o comentarios:</label>
+                <textarea id="alergias" name="alergias" rows="2" cols="20"
+                    placeholder="Indica si tienes alguna alergia..."></textarea>
+            </fieldset>
+
+            <input type="checkbox" id="acepto" name="acepto" required>
+            <label for="acepto">Acepto la política de privacidad</label>
+
+            <input type="checkbox" id="novedades" name="newsletter">
+            <label for="novedades">Quiero recibir novedades</label>
+
+            <br>
+            <button type="submit">Enviar reserva</button>
+            <button type="reset">Borrar todo</button>
+        </form>
+
+    </main>
+    <br>
+    <hr>
+
+    <footer>
+        <p>Bar La Fuente · Calle del Olivo, 12 · 28901 Getafe</p>
+        <p><a href="aviso-legal.html">Aviso legal y cookies</a></p>
+        <p>(c) 2026 Bar La Fuente</p>
+    </footer>
+</body>
+
+</html>
