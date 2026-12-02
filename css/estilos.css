@@ -4,6 +4,23 @@
   box-sizing: border-box;
 }
 
+/*Enlace skiplink*/
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 1rem;
+  background: #4a1c1f;
+  color: #faf6f0;
+  padding: 0.75rem 1rem;
+  text-decoration: underline;
+  z-index: 1000;
+}
+
+.skip-link:focus {
+  top: 1rem;
+  color: #faf6f0;
+}
+
 body {
   margin: 0;
   font-family: Georgia, serif; /* Más elegante para un bar */
@@ -12,6 +29,15 @@ body {
   color: #2b2118;
   text-align: center;
   width: 100%;
+}
+
+:focus-visible {
+  outline: 3px solid #8c2f39; /* Color rojo oscuro para resaltar el foco */
+  outline-offset: 4px;
+}
+
+header :focus-visible, .skip-link:focus-visible {
+  outline-color: #e6c27a; /* Color dorado para resaltar el foco en el header y skip-link */
 }
 
 header {
@@ -64,6 +90,10 @@ main {
   max-width: 1100px;
   margin: 0 auto;
   padding: 0 1rem;
+}
+
+main a{
+  text-decoration: underline;
 }
 
 main p {
@@ -200,17 +230,22 @@ form {
     padding: 0 2rem;
   }
 
-  img {
+  img-bar {
     flex-direction: row;
   }
 
-  img {
+  img-bar img {
     width: 45%;
+  }
+
+  .galeria-tapas {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
 /* Ordenador */
 @media (min-width: 1024px) {
-
-
+  .galeria-tapas {
+    grid-template-columns: repeat(4, 1fr);
+  }
 }
