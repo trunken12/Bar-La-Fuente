@@ -34,34 +34,41 @@
             <fieldset>
                 <legend>Tus datos</legend>
 
-                <label for="nombre">Nombre:</label>
+                <label for="nombre">Nombre: *</label>
                 <input type="text" id="nombre" name="nombre" required>
 
-                <label for="correo">Correo:</label>
+                <label for="correo">Correo: *</label>
                 <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
 
-                <label for="tel">Teléfono:</label>
+                <label for="tel">Teléfono: * </label>
                 <input type="tel" id="tel" name="tel" maxlength="9" required>
             </fieldset>
 
             <fieldset>
                 <legend>Tu reserva</legend>
 
-                <label for="fecha">Fecha:</label>
+                <label for="fecha">Fecha: *</label>
                 <input type="date" id="fecha" name="fecha" required>
 
-                <label for="hora">Hora:</label>
+                <label for="hora">Hora: *</label>
                 <input type="time" id="hora" name="hora" required>
 
-                <label for="personas">Personas:</label>
+                <label for="personas">Personas: *</label>
                 <input type="number" id="personas" name="personas" min="1" max="20" required>
+            </fieldset>
 
-                <p>Zona:</p>
+            <fieldset>
+                <legend>Zona:</legend>
+
                 <input type="radio" id="interior" name="zona" value="int" checked>
                 <label for="interior">Interior</label>
 
                 <input type="radio" id="terraza" name="zona" value="ter">
                 <label for="terraza">Terraza</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Disponibilidad</legend>
 
                 <label for="turno">Turno:</label>
                 <select id="turno" name="turno">
@@ -75,7 +82,7 @@
             </fieldset>
 
             <input type="checkbox" id="acepto" name="acepto" required>
-            <label for="acepto">Acepto la política de privacidad</label>
+            <label for="acepto">Acepto la política de privacidad *</label>
 
             <input type="checkbox" id="novedades" name="newsletter">
             <label for="novedades">Quiero recibir novedades</label>
