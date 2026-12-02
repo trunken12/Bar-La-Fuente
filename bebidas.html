@@ -5,36 +5,37 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bebidas</title>
-    <link rel="stylesheet" href="/css/estilos.css">
+    <link rel="stylesheet" href="css/estilos.css">
 </head>
 
 <body>
-    <div class="galeria">
-        <header>
-            <a href="index.html"><img src="img/logo.png" alt="Bar La Fuente, inicio" width="240" height="70"></a>
-            <nav aria-label="Principal">
-                <a href="index.html">Inicio</a>
-                <a href="carta.html">Carta</a>
-                <a href="menu-del-dia.html">Menú del día</a>
-                <a href="bebidas.html"  aria-current="page">Bebidas</a>
-                <a href="alergenos.html">Alérgenos</a>
-                <a href="eventos.html">Eventos</a>
-                <a href="reservas.html">Reservas</a>
-                <a href="trabaja.html">Trabaja con nosotros</a>
-                <a href="contacto.html">Contacto</a>
-                <a href="faq.html">Preguntas</a>
-                <a href="aviso-legal.html">Aviso legal</a>
-            </nav>
-        </header>
-        <main>
-            <h1>Bebidas</h1>
-            <h2>Cañas y refrescos</h2>
-            <div class="tabla">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header>
+        <a href="index.html"><img src="img/logo.png" alt="Bar La Fuente, inicio" width="240" height="70"></a>
+        <nav aria-label="Principal">
+            <a href="index.html">Inicio</a>
+            <a href="carta.html">Carta</a>
+            <a href="menu-del-dia.html">Menú del día</a>
+            <a href="bebidas.html" aria-current="page">Bebidas</a>
+            <a href="alergenos.html">Alérgenos</a>
+            <a href="eventos.html">Eventos</a>
+            <a href="reservas.html">Reservas</a>
+            <a href="trabaja.html">Trabaja con nosotros</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="faq.html">Preguntas</a>
+            <a href="aviso-legal.html">Aviso legal</a>
+        </nav>
+    </header>
+
+    <main id="contenido" tabindex="-1">
+        <h1>Bebidas</h1>
+        <h2>Cañas y refrescos</h2>
+        <div class="tabla">
             <table>
                 <tr>
-                    <th>Bebida</td>
-                    <th>Caña</th>
-                    <th>Doble</th>
+                    <th scope="col">Bebida</th>
+                    <th scope="col">Caña</th>
+                    <th scope="col">Doble</th>
                 </tr>
                 <tr>
                     <td>Cerveza de barril</td>
@@ -52,17 +53,17 @@
                     <td>3,00 €</td>
                 </tr>
             </table>
-            </div>
-            <h2>Vinos y vermut</h2>
-            <div class="tabla">
+        </div>
+        <h2>Vinos y vermut</h2>
+        <div class="tabla">
             <table>
                 <tr>
                     <td colspan="2"></td>
-                    <th>Copa</th>
-                    <th>Botella</th>
+                    <th scope="col">Copa</th>
+                    <th scope="col">Botella</th>
                 </tr>
                 <tr>
-                    <td rowspan=2>Tinto</td>
+                    <td rowspan="2">Tinto</td>
                     <td>Rioja crianza</td>
                     <td>3,00 €</td>
                     <td>18,00 €</td>
@@ -74,29 +75,29 @@
                 </tr>
                 <tr>
                     <td>
-                        Vermut de grifo       
+                        Vermut de grifo
                     </td>
                     <td>2,80 €</td>
                     <td>-</td>
                     <td></td>
                 </tr>
-            <div class="tabla">
+                <div class="tabla">
             </table>
-            </div>
-            <img src="img/vermut-400.jpg" alt="Vermut de grifo con una rodaja de naranja">
-            <p>Nuestro vermut de grifo se sirve con sifón, aceituna y una rodaja de naranja.</p>
-            </table>
-        </main>
-        </main>
-        <br>
-        <hr>
+        </div>
+        <img src="img/vermut-400.jpg" alt="Vermut de grifo con una rodaja de naranja">
+        <p>Nuestro vermut de grifo se sirve con sifón, aceituna y una rodaja de naranja.</p>
+        </table>
+    </main>
+    </main>
+    <br>
+    <hr>
 
-        <footer>
-            <p>Bar La Fuente · Calle del Olivo, 12 · 28901 Getafe</p>
-            <p><a href="aviso-legal.html">Aviso legal y cookies</a></p>
-            <p>(c) 2026 Bar La Fuente</p>
-        </footer>
-    </div>
+    <footer>
+        <p>Bar La Fuente · Calle del Olivo, 12 · 28901 Getafe</p>
+        <p><a href="aviso-legal.html">Aviso legal y cookies</a></p>
+        <p>(c) 2026 Bar La Fuente</p>
+    </footer>
+
 </body>
 
 </html>

@@ -145,6 +145,14 @@ li {
   gap: 1rem;
 }
 
+.enlaces-destacados {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  margin: 1.5rem 0;
+}
+
 .galeria-tapas {
   display: grid;
   grid-template-columns: 1fr;
@@ -188,11 +196,15 @@ th {
 }
 
 .red {
-  background-color: red;
+  background-color: #fce8e8;
+  color: #991b1b; /* Texto rojo oscuro para buen contraste */
+  font-weight: bold;
 }
 
 .green {
-  background-color: green;
+  background-color: #dcfce7;
+  color: #166564; /* Texto verde oscuro para buen contraste */
+  font-weight: bold;
 }
 
 .tabla {
@@ -230,15 +242,19 @@ form {
     padding: 0 2rem;
   }
 
-  img-bar {
+  .img-bar {
     flex-direction: row;
   }
 
-  img-bar img {
+  .img-bar img {
     width: 45%;
   }
 
   .galeria-tapas {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .carta {
     grid-template-columns: repeat(2, 1fr);
   }
 }
@@ -247,5 +263,9 @@ form {
 @media (min-width: 1024px) {
   .galeria-tapas {
     grid-template-columns: repeat(4, 1fr);
+  }
+
+  .carta {
+    grid-template-columns: repeat(3, 1fr);
   }
 }
