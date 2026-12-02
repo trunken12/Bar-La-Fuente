@@ -200,26 +200,17 @@ form {
     padding: 0 2rem;
   }
 
-  .img-bar {
+  img {
     flex-direction: row;
   }
 
-  .img-bar img {
+  img {
     width: 45%;
-  }
-
-  .galeria-tapas {
-    grid-template-columns: repeat(2, 1fr);
   }
 }
 
 /* Ordenador */
 @media (min-width: 1024px) {
-  .galeria-tapas {
-    grid-template-columns: repeat(4, 1fr);
-  }
 
-  .carta {
-    grid-template-columns: repeat(3, 1fr);
-  }
+
 }
