@@ -1,55 +1,32 @@
-/* Hoja de estilos del bar */
-/* @import url("viejo.css"); */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
 
 body {
   margin: 0;
   font-family: Georgia, serif; /* Más elegante para un bar */
   font-size: 1.2rem;
-  background-color: #FAF6F0;
-  color: #2B2118;
+  background-color: #faf6f0;
+  color: #2b2118;
   text-align: center;
   width: 100%;
 }
 
-
 header {
-  background-color: #4A1C1F;
-  color: #FAF6F0; /* Texto claro para que resalte en el header oscuro */
+  background-color: #4a1c1f;
+  color: #faf6f0; /* Texto claro para que resalte en el header oscuro */
   padding: 1rem;
   text-align: center;
-}
-
-main p{
-  text-align: center;
-}
-
-h1, h2 {
-  color: #8C2F39;
-}
-
-h1 { 
-  font-size: 2.25rem; 
-}
-
-h2 { 
-  font-size: 1.7rem; 
-  margin-top: 2rem; 
-}
-
-ul, ol {
-  list-style: none;
-  padding: 0;
-  line-height: 1.5;
-}
-
-li {
-  text-align:center
 }
 
 nav {
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-evenly;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
   margin-top: 40px;
   margin-bottom: 20px;
 }
@@ -60,36 +37,100 @@ nav a {
 }
 
 nav a:hover {
-  background-color: #8C2F39;
+  background-color: #8c2f39;
 }
 
 a {
-  color: #8C2F39; /* Tono vino, a juego con tus títulos */
+  color: #8c2f39;
   text-decoration: none;
-  margin-left: 10px;
-  margin-right: 10px;
 }
 
 a:hover {
-  color: #4A1C1F; /* Se oscurece al pasar el ratón */
+  color: #4a1c1f; /* Se oscurece al pasar el ratón */
   text-decoration: underline;
 }
 
 /* 2. Enlaces solo dentro del header (visibles sobre el fondo oscuro) */
 header a {
-  color: #FAF6F0;
+  color: #faf6f0;
 }
 
 header a:hover {
-  color: #E6C27A; /* Mantiene el efecto dorado en la cabecera */
+  color: #e6c27a; /* Mantiene el efecto dorado en la cabecera */
   text-decoration: none;
 }
 
-figure {
-  margin: 0; /* Quita los 40px laterales por defecto de <figure> */
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1rem;
 }
 
-/* Pon esto FUERA de cualquier @media */
+main p {
+  text-align: center;
+}
+
+h1,
+h2 {
+  color: #8c2f39;
+}
+
+h1 {
+  font-size: 2.25rem;
+}
+
+h2 {
+  font-size: 1.7rem;
+  margin-top: 2rem;
+}
+
+ul,
+ol {
+  list-style: none;
+  padding: 0;
+  line-height: 1.5;
+}
+
+li {
+  text-align: center;
+}
+
+.carta {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.carta section {
+  border: 1px solid #8a948e;
+  border-radius: 6px;
+  padding: 1rem;
+}
+
+.img-bar {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.galeria-tapas {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.galeria-tapas img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+figure {
+  margin: 0;
+}
+
 img {
   max-width: 100%;
   height: auto;
@@ -104,14 +145,15 @@ table {
   border-collapse: collapse; /* Une los bordes de las celdas en una sola línea */
 }
 
-th, td {
+th,
+td {
   border: 1px solid #8a948e; /* Gris con buen contraste para que las líneas se vean nítidas */
   padding: 0.75rem; /* Espacio interno para que el texto no toque las líneas */
 }
 
 th {
-  background-color: #4A1C1F;
-  color: #FAF6F0; /* Texto crema claro */
+  background-color: #4a1c1f;
+  color: #faf6f0; /* Texto crema claro */
   font-weight: bold;
 }
 
@@ -123,68 +165,61 @@ th {
   background-color: green;
 }
 
+.tabla {
+  overflow-x: auto;
+}
+
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+iframe {
+  max-width: 100%;
+}
+
+audio {
+  max-width: 100%;
+}
+
 details {
-  background-color: #FAF6F0;
+  background-color: #faf6f0;
   border: 1px solid #8a948e;
   padding: 0.5rem;
   margin: 1rem auto;
   width: 80%;
 }
 
-form{
-   background-color: #f8f4f8;
+form {
+  background-color: #f8f4f8;
 }
 
-
-@media (min-width: 40em) {
-
-  .galeria {
-    font-size: 0.2rem;
-  }
-
+/* Tablet */
+@media (min-width: 640px) {
   main {
-    padding: 0 2rem; 
+    padding: 0 2rem;
   }
 
- 
-  figure {
-    display: inline-block;
+  .img-bar {
+    flex-direction: row;
+  }
+
+  .img-bar img {
     width: 45%;
-    margin: 1%;
-    vertical-align: top;
   }
 
-  figure img {
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
-    border-radius: 6px;
+  .galeria-tapas {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
-
-@media (min-width: 64em) {
-  /* Centra el contenido principal a un máximo de 1100px mientras header y footer ocupan el 100% */
-
-  main {
-    max-width: 1100px;
-    margin: 0 auto;
-    width: 100%;
+/* Ordenador */
+@media (min-width: 1024px) {
+  .galeria-tapas {
+    grid-template-columns: repeat(4, 1fr);
   }
 
-  /* Coloca las fotos de las tapas en 4 columnas en una sola fila */
-  figure {
-    width: 22%;
-    margin: 1%;
+  .carta {
+    grid-template-columns: repeat(3, 1fr);
   }
-}
-
-table {
-  display: block;
-  width: fit-content;
-  max-width: 100%;
-  overflow-x: auto; /* Permite deslizar la tabla en móvil sin romper la página */
-  text-align: center;
-  margin: 10px auto 30px auto;
-  border-collapse: collapse;
 }

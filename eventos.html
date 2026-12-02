@@ -1,70 +1,96 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Eventos</title>
-    <link rel="stylesheet" href="/css/estilos.css">
-</head>
+    <link rel="stylesheet" href="/css/estilos.css" />
+  </head>
 
-<body>
+  <body>
     <header>
-        <a href="index.html"><img src="img/logo.png" alt="Bar La Fuente, inicio" width="240" height="70"></a>
-        <nav aria-label="Principal">
-            <a href="index.html">Inicio</a>
-            <a href="carta.html">Carta</a>
-            <a href="menu-del-dia.html">Menú del día</a>
-            <a href="bebidas.html">Bebidas</a>
-            <a href="alergenos.html">Alérgenos</a>
-            <a href="eventos.html"  aria-current="page">Eventos</a>
-            <a href="reservas.html">Reservas</a>
-            <a href="trabaja.html">Trabaja con nosotros</a>
-            <a href="contacto.html">Contacto</a>
-            <a href="faq.html">Preguntas</a>
-            <a href="aviso-legal.html">Aviso legal</a>
-        </nav>
+      <a href="index.html"
+        ><img
+          src="img/logo.png"
+          alt="Bar La Fuente, inicio"
+          width="240"
+          height="70"
+      /></a>
+      <nav aria-label="Principal">
+        <a href="index.html">Inicio</a>
+        <a href="carta.html">Carta</a>
+        <a href="menu-del-dia.html">Menú del día</a>
+        <a href="bebidas.html">Bebidas</a>
+        <a href="alergenos.html">Alérgenos</a>
+        <a href="eventos.html" aria-current="page">Eventos</a>
+        <a href="reservas.html">Reservas</a>
+        <a href="trabaja.html">Trabaja con nosotros</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="faq.html">Preguntas</a>
+        <a href="aviso-legal.html">Aviso legal</a>
+      </nav>
     </header>
 
     <main>
-        <h1>Eventos</h1>
-        <p><b>Sábado 12:</b> fútbol en pantalla grande<br>
-            <b>Viernes 18:</b> música en directo<br>
-            <b>Domingo 20:</b> cata de vermut
-        </p>
-        <h2>Ambiente del bar</h2>
-        <audio src="media/ambiente.mp3" autoplay loop></audio>
+      <h1>Eventos</h1>
+      <p>
+        <b>Sábado 12:</b> fútbol en pantalla grande<br />
+        <b>Viernes 18:</b> música en directo<br />
+        <b>Domingo 20:</b> cata de vermut
+      </p>
+      <h2>Ambiente del bar</h2>
 
+      <audio controls>
+        <source src="media/ambiente.mp3" type="audio/mpeg" />
+        <a href="media/ambiente.mp3">Descárgalo</a>
+      </audio>
 
-        <audio controls>
-            <source src="media/ambiente.mp3" type="audio/mpeg">
-            <a href="media/ambiente.mp3">Descárgalo</a>
-        </audio>
+      <h2>Vídeo de presentación</h2>
+      <video
+        controls=""
+        width="640"
+        height="360"
+        poster="media/presentacion.jpg"
+        preload="metadata"
+      >
+        <source src="media/presentacion.mp4" type="video/mp4" />
+        <track
+          src="media/presentacion.es.vtt"
+          kind="subtitles"
+          srclang="es"
+          label="Español"
+          default=""
+        />
+      </video>
 
-
-
-        <h2>Vídeo de presentación</h2>
-        <video controls="" width="640" height="360" poster="media/presentacion.jpg" preload="metadata">
-            <source src="media/presentacion.mp4" type="video/mp4">
-            <track src="media/presentacion.es.vtt" kind="subtitles" srclang="es" label="Español" default="">
-        </video>
-
-
-        <h2>Partido en directo</h2>
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/LEeAlA0yOtA?si=DRzTj5GhHfANLrpv"
-            title="YouTube video player" frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        <p>"Aquí se come como en casa" - Un cliente</p>
+      <h2>Partido en directo</h2>
+      <iframe
+        width="560"
+        height="315"
+        src="https://www.youtube.com/embed/LEeAlA0yOtA?si=DRzTj5GhHfANLrpv"
+        title="YouTube video player"
+        frameborder="0"
+        allow="
+          accelerometer;
+          autoplay;
+          clipboard-write;
+          encrypted-media;
+          gyroscope;
+          picture-in-picture;
+          web-share;
+        "
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+      ></iframe>
+      <p>"Aquí se come como en casa" - Un cliente</p>
     </main>
-    <br>
-    <hr>
+    <br />
+    <hr />
 
     <footer>
-        <p>Bar La Fuente · Calle del Olivo, 12 · 28901 Getafe</p>
-        <p><a href="aviso-legal.html">Aviso legal y cookies</a></p>
-        <p>(c) 2026 Bar La Fuente</p>
+      <p>Bar La Fuente · Calle del Olivo, 12 · 28901 Getafe</p>
+      <p><a href="aviso-legal.html">Aviso legal y cookies</a></p>
+      <p>(c) 2026 Bar La Fuente</p>
     </footer>
-</body>
-
+  </body>
 </html>
