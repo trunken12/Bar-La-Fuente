@@ -36,7 +36,8 @@ body {
   outline-offset: 4px;
 }
 
-header :focus-visible, .skip-link:focus-visible {
+header :focus-visible,
+.skip-link:focus-visible {
   outline-color: #e6c27a; /* Color dorado para resaltar el foco en el header y skip-link */
 }
 
@@ -92,7 +93,7 @@ main {
   padding: 0 1rem;
 }
 
-main a{
+main a {
   text-decoration: underline;
 }
 
@@ -234,7 +235,82 @@ details {
 }
 
 form {
-  background-color: #f8f4f8;
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background-color: #ffffff;
+  border: 1px solid #8a948e;
+  border-radius: 8px;
+  text-align: left;
+}
+
+fieldset {
+  min-width: 0;
+  border: 1px solid #8a948e;
+  border-radius: 6px;
+  padding: 1rem;
+  margin: 0 0 1.5rem;
+}
+
+legend {
+  color: #8c2f39;
+  font-weight: bold;
+  padding: 0 0.5rem;
+}
+
+form input,
+form select,
+form textarea,
+form button {
+  font: inherit;
+}
+
+input:not([type='radio']):not([type='checkbox']):not([type='submit']):not(
+    [type='reset']
+  ),
+select,
+textarea {
+  display: block;
+  width: 100%;
+  padding: 0.75rem;
+  margin: 0.5rem 0 1rem;
+  border: 1px solid #8a948e;
+  border-radius: 5px;
+  background-color: #ffffff;
+  color: #2b2118;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button,
+input[type='submit'],
+input[type='reset'] {
+  padding: 0.75rem 1.25rem;
+  border: 1px solid #4a1c1f;
+  border-radius: 5px;
+  background-color: #4a1c1f;
+  color: #faf6f0;
+  cursor: pointer;
+  margin: 0.5rem 0;
+}
+
+button:hover,
+input[type='submit']:hover,
+input[type='reset']:hover {
+  background-color: #8c2f39;
+}
+
+button[type='reset'],
+input[type='reset'] {
+  background-color: #ffffff;
+  color: #4a1c1f;
+}
+
+button[type='reset']:hover,
+input[type='reset']:hover {
+  background-color: #faf6f0;
 }
 
 /* Tablet */
