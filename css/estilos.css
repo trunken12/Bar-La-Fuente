@@ -1,10 +1,29 @@
+/* ======================================
+   BAR LA FUENTE
+   Hoja de estilos principal
+   ====================================== */
+
+/* 1. ESTILOS GENERALES */
+
 *,
 *::before,
 *::after {
   box-sizing: border-box;
 }
 
-/*Enlace skiplink*/
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: 1.2rem;
+  background-color: #faf6f0;
+  color: #2b2118;
+  text-align: center;
+  width: 100%;
+}
+
+/* 2. ACCESIBILIDAD */
+
+/* Permite acceder al contenido sin recorrer toda la navegación. */
 .skip-link {
   position: absolute;
   top: -100px;
@@ -21,31 +40,48 @@
   color: #faf6f0;
 }
 
-body {
-  margin: 0;
-  font-family: Georgia, serif; /* Más elegante para un bar */
-  font-size: 1.2rem;
-  background-color: #faf6f0;
-  color: #2b2118;
-  text-align: center;
-  width: 100%;
-}
-
 :focus-visible {
-  outline: 3px solid #8c2f39; /* Color rojo oscuro para resaltar el foco */
+  outline: 3px solid #8c2f39;
   outline-offset: 4px;
 }
 
+/* Foco dorado para distinguirlo sobre fondos oscuros. */
 header :focus-visible,
 .skip-link:focus-visible {
-  outline-color: #e6c27a; /* Color dorado para resaltar el foco en el header y skip-link */
+  outline-color: #e6c27a;
 }
+
+/* 3. ENLACES */
+
+a {
+  color: #8c2f39;
+  text-decoration: none;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+a:hover {
+  color: #4a1c1f;
+  text-decoration: underline;
+}
+
+/* 4. CABECERA Y NAVEGACIÓN */
 
 header {
   background-color: #4a1c1f;
-  color: #faf6f0; /* Texto claro para que resalte en el header oscuro */
+  color: #faf6f0;
   padding: 1rem;
   text-align: center;
+}
+
+header a {
+  color: #faf6f0;
+}
+
+header a:hover {
+  color: #e6c27a;
+  text-decoration: none;
 }
 
 nav {
@@ -67,28 +103,7 @@ nav a:hover {
   background-color: #8c2f39;
 }
 
-a {
-  color: #8c2f39;
-  text-decoration: none;
-  transition:
-    background-color 0.2s ease,
-    color 0.2s ease;
-}
-
-a:hover {
-  color: #4a1c1f; /* Se oscurece al pasar el ratón */
-  text-decoration: underline;
-}
-
-/* 2. Enlaces solo dentro del header (visibles sobre el fondo oscuro) */
-header a {
-  color: #faf6f0;
-}
-
-header a:hover {
-  color: #e6c27a; /* Mantiene el efecto dorado en la cabecera */
-  text-decoration: none;
-}
+/* 5. CONTENIDO PRINCIPAL Y TIPOGRAFÍA */
 
 main {
   max-width: 1100px;
@@ -129,6 +144,8 @@ li {
   text-align: center;
 }
 
+/* 6. COMPONENTES */
+
 .carta {
   display: grid;
   grid-template-columns: 1fr;
@@ -141,20 +158,39 @@ li {
   padding: 1rem;
 }
 
-.img-bar {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  gap: 1rem;
-}
-
 .enlaces-destacados {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 1.5rem;
   margin: 1.5rem 0;
+}
+
+details {
+  background-color: #faf6f0;
+  border: 1px solid #8a948e;
+  padding: 0.5rem;
+  margin: 1rem auto;
+  width: 80%;
+}
+
+/* 7. IMÁGENES Y GALERÍAS */
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+figure {
+  margin: 0;
+}
+
+.img-bar {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
 }
 
 .galeria-tapas {
@@ -169,51 +205,45 @@ li {
   border-radius: 6px;
 }
 
-figure {
-  margin: 0;
-}
-
-img {
-  max-width: 100%;
-  height: auto;
-}
+/* 8. TABLAS */
 
 table {
   text-align: center;
-  margin-left: auto;
-  margin-right: auto;
-  margin-top: 10px;
-  margin-bottom: 30px;
-  border-collapse: collapse; /* Une los bordes de las celdas en una sola línea */
+  margin: 10px auto 30px;
+  border-collapse: collapse;
 }
 
 th,
 td {
-  border: 1px solid #8a948e; /* Gris con buen contraste para que las líneas se vean nítidas */
-  padding: 0.75rem; /* Espacio interno para que el texto no toque las líneas */
+  border: 1px solid #8a948e;
+  padding: 0.75rem;
 }
 
 th {
   background-color: #4a1c1f;
-  color: #faf6f0; /* Texto crema claro */
+  color: #faf6f0;
   font-weight: bold;
 }
 
-.red {
+/* El texto Sí/No evita depender únicamente del color. */
+.contiene-alergeno {
   background-color: #fce8e8;
-  color: #991b1b; /* Texto rojo oscuro para buen contraste */
+  color: #991b1b;
   font-weight: bold;
 }
 
-.green {
+.sin-alergeno {
   background-color: #dcfce7;
-  color: #166564; /* Texto verde oscuro para buen contraste */
+  color: #166564;
   font-weight: bold;
 }
 
+/* Evita que las tablas desborden la pantalla en móviles. */
 .tabla {
   overflow-x: auto;
 }
+
+/* 9. CONTENIDO MULTIMEDIA */
 
 video {
   max-width: 100%;
@@ -229,13 +259,7 @@ audio {
   max-width: 100%;
 }
 
-details {
-  background-color: #faf6f0;
-  border: 1px solid #8a948e;
-  padding: 0.5rem;
-  margin: 1rem auto;
-  width: 80%;
-}
+/* 10. FORMULARIOS Y BOTONES */
 
 form {
   max-width: 700px;
@@ -268,6 +292,7 @@ form button {
   font: inherit;
 }
 
+/* Excluye casillas, opciones y botones de los campos de ancho completo. */
 input:not([type='radio']):not([type='checkbox']):not([type='submit']):not(
     [type='reset']
   ),
@@ -297,6 +322,9 @@ input[type='reset'] {
   color: #faf6f0;
   cursor: pointer;
   margin: 0.5rem 0;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
 }
 
 button:hover,
@@ -305,6 +333,7 @@ input[type='reset']:hover {
   background-color: #8c2f39;
 }
 
+/* Diferencia visualmente la acción de reiniciar del envío. */
 button[type='reset'],
 input[type='reset'] {
   background-color: #ffffff;
@@ -315,6 +344,8 @@ button[type='reset']:hover,
 input[type='reset']:hover {
   background-color: #faf6f0;
 }
+
+/* 11. DISEÑO RESPONSIVE */
 
 /* Tablet */
 @media (min-width: 640px) {
@@ -339,7 +370,7 @@ input[type='reset']:hover {
   }
 }
 
-/* Ordenador */
+/* Escritorio */
 @media (min-width: 1024px) {
   .galeria-tapas {
     grid-template-columns: repeat(4, 1fr);
@@ -350,7 +381,8 @@ input[type='reset']:hover {
   }
 }
 
-/* Accesibilidad: movimiento reducido */
+/* 12. MOVIMIENTO REDUCIDO */
+
 @media (prefers-reduced-motion: reduce) {
   a,
   button,
@@ -360,7 +392,8 @@ input[type='reset']:hover {
   }
 }
 
-/* Estilos de impresión */
+/* 13. ESTILOS DE IMPRESIÓN */
+
 @media print {
   nav,
   .skip-link,
@@ -373,16 +406,15 @@ input[type='reset']:hover {
     display: none;
   }
 
-  body {
-    color: #000;
-    background-color: #fff;
-  }
-
+  body,
   header,
   h1,
   h2,
   th,
-  td {
+  td,
+  a,
+  .contiene-alergeno,
+  .sin-alergeno {
     color: #000;
     background-color: #fff;
   }
