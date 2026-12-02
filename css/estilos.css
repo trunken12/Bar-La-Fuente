@@ -70,6 +70,9 @@ nav a:hover {
 a {
   color: #8c2f39;
   text-decoration: none;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
 }
 
 a:hover {
@@ -344,5 +347,51 @@ input[type='reset']:hover {
 
   .carta {
     grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Accesibilidad: movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+  a,
+  button,
+  input[type='submit'],
+  input[type='reset'] {
+    transition: none;
+  }
+}
+
+/* Estilos de impresión */
+@media print {
+  nav,
+  .skip-link,
+  button,
+  input[type='submit'],
+  input[type='reset'],
+  video,
+  audio,
+  iframe {
+    display: none;
+  }
+
+  body {
+    color: #000;
+    background-color: #fff;
+  }
+
+  header,
+  h1,
+  h2,
+  th,
+  td {
+    color: #000;
+    background-color: #fff;
+  }
+
+  .tabla {
+    overflow: visible;
+  }
+
+  a[href^='http']::after {
+    content: ' (' attr(href) ')';
   }
 }

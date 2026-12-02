@@ -74,6 +74,31 @@ El proyecto contempla los siguientes objetivos:
 - Contraste adecuado de colores.
 - Compatibilidad con diferentes navegadores.
 
+## Auditoría de calidad con Lighthouse
+
+Se ha realizado una auditoría inicial de la página principal
+y se han aplicado mejoras de rendimiento, accesibilidad y SEO.
+
+| Categoría        | Antes | Después |
+| ---------------- | ----: | ------: |
+| Rendimiento      |    75 |     100 |
+| Accesibilidad    |   100 |     100 |
+| Buenas prácticas |    92 |      92 |
+| SEO              |    91 |     100 |
+
+### Mejoras implementadas
+
+- Optimización de imágenes.
+- Conversión de imágenes al formato WebP.
+- Carga diferida mediante lazy loading.
+- Priorización de la imagen principal.
+- Incorporación de metadescripción.
+- Mejora de la navegación mediante teclado.
+- Implementación de indicadores de foco visible.
+
+Auditoría realizada el 2 de diciembre de 2026
+sobre index.html en un entorno local.
+
 ## Estado del proyecto
 
 - [x] Estructura HTML.
