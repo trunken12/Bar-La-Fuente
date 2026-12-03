@@ -128,7 +128,7 @@ Estándar de análisis: WCAG 2.1 AA.
 | Google Chrome   | Correcto  |
 | Safari          | Correcto  |
 | Mozilla Firefox | Correcto  |
-| Móvil real      | Pendiente |
+| Móvil real      | Correcto  |
 
 En Safari se ha comprobado la navegación por teclado
 activando la opción de tabulación de todos los elementos.
@@ -147,17 +147,22 @@ activando la opción de tabulación de todos los elementos.
 - [x] Diseño responsive.
 - [x] Revisión de accesibilidad.
 - [x] Auditoría con Lighthouse.
+- [x] Auditoría con axe DevTools.
 - [x] Validación HTML y CSS.
 - [x] Pruebas en diferentes navegadores.
-- [ ] Publicación en GitHub Pages.
+- [x] Prueba en móvil real.
+- [x] Refactorización CSS.
+- [x] Publicación en GitHub Pages.
 
 ## Demo online
 
-Pendiente de publicación en GitHub Pages.
+[Visitar Bar La Fuente](https://trunken12.github.io/Bar-La-Fuente/)
 
 ## Autor
 
-- Nombre del desarrollador.
+- [trunken12](https://github.com/trunken12)
+- Estudiante de Desarrollo de Aplicaciones con Tecnologías Web.
+- CMICE Getafe.
 
 ## Contexto académico
 
