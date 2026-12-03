@@ -63,6 +63,18 @@ Se ha elegido HTML5 y CSS3 propio, sin frameworks, para tener un mayor control s
 
 Se utilizan Flexbox, CSS Grid y media queries para adaptar la distribución del contenido a diferentes dispositivos.
 
+| Criterio                | CSS propio          | Bootstrap                    | Tailwind CSS                 |
+| ----------------------- | ------------------- | ---------------------------- | ---------------------------- |
+| Velocidad de desarrollo | Media               | Alta                         | Alta con experiencia         |
+| Control del diseño      | Alto                | Medio                        | Alto                         |
+| Peso                    | Reducido            | Mayor si se importa completo | Variable según configuración |
+| Curva de aprendizaje    | Fundamentos de CSS  | Media                        | Media                        |
+| Mantenimiento           | Organización manual | Componentes reutilizables    | Clases de utilidad           |
+
+Se ha elegido CSS propio para comprender los fundamentos
+del diseño web, controlar los estilos y evitar dependencias
+externas innecesarias.
+
 ## Accesibilidad y control de calidad
 
 El proyecto contempla los siguientes objetivos:
@@ -99,16 +111,44 @@ y se han aplicado mejoras de rendimiento, accesibilidad y SEO.
 Auditoría realizada el 2 de diciembre de 2026
 sobre index.html en un entorno local.
 
+## Auditoría con axe DevTools
+
+- 11 páginas analizadas.
+- 10 páginas sin incidencias automáticas.
+- 3 incidencias externas en el reproductor de YouTube.
+- Corrección del acceso mediante teclado a las tablas.
+- Incidencias externas documentadas en la Issue #1.
+
+Estándar de análisis: WCAG 2.1 AA.
+
+## Compatibilidad con navegadores
+
+| Navegador       | Resultado |
+| --------------- | --------- |
+| Google Chrome   | Correcto  |
+| Safari          | Correcto  |
+| Mozilla Firefox | Correcto  |
+| Móvil real      | Pendiente |
+
+En Safari se ha comprobado la navegación por teclado
+activando la opción de tabulación de todos los elementos.
+
+## Validación del código
+
+- 11 archivos HTML validados con el W3C.
+- Hoja de estilos CSS validada con el W3C.
+- 0 errores de validación.
+
 ## Estado del proyecto
 
 - [x] Estructura HTML.
 - [x] Diseño CSS.
 - [x] Flexbox y CSS Grid.
 - [x] Diseño responsive.
-- [ ] Revisión de accesibilidad.
-- [ ] Auditoría con Lighthouse.
-- [ ] Validación HTML y CSS.
-- [ ] Pruebas en diferentes navegadores.
+- [x] Revisión de accesibilidad.
+- [x] Auditoría con Lighthouse.
+- [x] Validación HTML y CSS.
+- [x] Pruebas en diferentes navegadores.
 - [ ] Publicación en GitHub Pages.
 
 ## Demo online

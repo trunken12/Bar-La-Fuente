@@ -427,3 +427,10 @@ input[type='reset']:hover {
     content: ' (' attr(href) ')';
   }
 }
+
+/* Mejora progresiva de la navegación */
+@supports (gap: 0.5rem) {
+  nav {
+    gap: 0.5rem;
+  }
+}
